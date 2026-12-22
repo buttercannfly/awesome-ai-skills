@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-133-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-134-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-skills?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-skills)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-skills/](https://buttercannfly.github.io/awesome/ai-skills/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **133** live-verified entries · **132** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **134** live-verified entries · **132** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -74,6 +74,7 @@ gh issue create --repo buttercannfly/awesome-ai-skills \
 
 ## 🆕 Recently Added
 
+- [MartLLM Agent Skills](https://martllm.com/docs/agent-skills) — Ten installable SKILL.md packages for image, video, music, speech and 3D generation plus OCR and cheapest-model picking; each finds a model, quotes the price, then makes the file. Installs through the open npx skills installer. — `#skill-md` `#image-generation` `#video-generation` · `2026-12-22`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Five installable SKILL.md skills and .claude-plugin marketplace for multilingual medical Q&amp;A, lab reference units, WHO Asia-Pacific nutrition, and zero-auth Remote MCP (https://healthvietnam.com/mcp). — `★6` · `CC-BY-4.0` · `#agent-skills` `#claude-skills` `#health` · `2026-12-21`
 - [ReMynd](https://remyndai.com/) — ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default. · `2026-12-21`
 
@@ -90,7 +91,7 @@ gh issue create --repo buttercannfly/awesome-ai-skills \
 | `seo-marketing-content` | SEO, Growth, Writing &amp; Social Skills | 12 |
 | `browser-research-ops` | Browser Automation, Research &amp; Ops Skills | 14 |
 | `rules-instructions` | Cursor Rules, Copilot Instructions &amp; AGENTS.md | 11 |
-| `other` | Other AI Agent Skills | 2 |
+| `other` | Other AI Agent Skills | 3 |
 
 ---
 
@@ -103,7 +104,7 @@ gh issue create --repo buttercannfly/awesome-ai-skills \
 - [SEO, Growth, Writing & Social Skills](#seo-growth-writing-social-skills) (12)
 - [Browser Automation, Research & Ops Skills](#browser-automation-research-ops-skills) (14)
 - [Cursor Rules, Copilot Instructions & AGENTS.md](#cursor-rules-copilot-instructions-agentsmd) (11)
-- [Other AI Agent Skills](#other-ai-agent-skills) (2)
+- [Other AI Agent Skills](#other-ai-agent-skills) (3)
 
 ---
 
@@ -266,6 +267,7 @@ gh issue create --repo buttercannfly/awesome-ai-skills \
 ### Other AI Agent Skills
 
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Five installable SKILL.md skills and .claude-plugin marketplace for multilingual medical Q&amp;A, lab reference units, WHO Asia-Pacific nutrition, and zero-auth Remote MCP (https://healthvietnam.com/mcp). — `★6` · `CC-BY-4.0` · `#agent-skills` `#claude-skills` `#health`
+- [MartLLM Agent Skills](https://martllm.com/docs/agent-skills) — Ten installable SKILL.md packages for image, video, music, speech and 3D generation plus OCR and cheapest-model picking; each finds a model, quotes the price, then makes the file. Installs through the open npx skills installer. — `#skill-md` `#image-generation` `#video-generation`
 - [ReMynd](https://remyndai.com/) — ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
@@ -295,4 +297,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **133** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **134** · Updated: 2026-12-22_
