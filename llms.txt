@@ -25,7 +25,7 @@ coding-engineering, testing-review-security, frontend-design-ui, devops-cloud-da
 - Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/submit.schema.json
-- Complete JSON Index (136 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json
+- Complete JSON Index (137 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/entries/_template.json
 
 ## Related Directories
@@ -34,7 +34,7 @@ coding-engineering, testing-review-security, frontend-design-ui, devops-cloud-da
 - https://github.com/buttercannfly/awesome-ai-agents — Autonomous Agents, Browser Agents & Multi-Agent Frameworks
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
 
-## Top Active Entries (60 / 136)
+## Top Active Entries (60 / 137)
 - [rea](https://github.com/morluto/rea) [★504k] (testing-review-security): Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
 - [Superpowers](https://github.com/obra/superpowers) [★341k] (coding-engineering): Agentic skills framework and disciplined software development workflow methodology for AI coding assistants.
 - [ponytail](https://github.com/DietrichGebert/ponytail) [★217k] (rules-instructions): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
@@ -96,4 +96,4 @@ coding-engineering, testing-review-security, frontend-design-ui, devops-cloud-da
 - [SkillOpt](https://github.com/microsoft/SkillOpt) [★20.1k] (devops-cloud-data): SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.
 - [Stitch Skills](https://github.com/google-labs-code/stitch-skills) [★18.6k] (frontend-design-ui): A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 
-_(Showing top 60 of 136 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json for the complete catalog.)_
+_(Showing top 60 of 137 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json for the complete catalog.)_

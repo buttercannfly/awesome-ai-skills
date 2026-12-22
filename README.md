@@ -1,6 +1,6 @@
 # ⚡ Awesome AI Skills
 
-[![Entries](https://img.shields.io/badge/verified_entries-136-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-137-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-skills?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-skills)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-skills/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-skills/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-skills/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`136` active · `133` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`137` active · `134` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,6 +32,7 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-skills/feed.xml))
 
+- [OrkasVideoStudio Composition Design Review](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/composition-design-review) — An OrkasVideoStudio agent skill for reviewing video drafts and previews. Inspect the snapshot frame index, open flagged frames at full size and return actionable repair notes. — `★740` · `TypeScript` · `MIT` · [GitHub](https://github.com/Orkas-AI/Orkas-VideoStudio) · `2026-12-22` · `#skill-md` `#video-editing` `#design-review`
 - [BeReach LinkedIn Prospecting Skills](https://github.com/bereach-ai/linkedin-prospecting-skills) — 6 Claude skills for LinkedIn prospecting and cold email: find the right people, sort them into personas, learn your voice, write invitations, first messages and follow-ups, measure acceptance and replies at 7 days. — `★9` · `MIT` · `2026-12-22` · `#skills` `#linkedin` `#sales`
 - [Maestro Ad Library Skill](https://library.maestrogtm.com/skill.md) — A SKILL.md guide for researching competitor ads with Maestro’s MCP server. It covers finding creative examples, comparing landing pages and using video transcripts in briefs. — `2026-12-22` · `#skill` `#advertising` `#mcp`
 - [MartLLM Agent Skills](https://martllm.com/docs/agent-skills) — Ten installable SKILL.md packages for image, video, music, speech and 3D generation plus OCR and cheapest-model picking; each finds a model, quotes the price, then makes the file. Installs through the open npx skills installer. — `2026-12-22` · `#skill-md` `#image-generation` `#video-generation`
@@ -42,7 +43,7 @@
 
 ## 🧭 Jump to Category
 
-[Coding, Architecture & Refactoring Skills (22)](#coding-architecture-refactoring-skills) · [Testing, Code Review & Security Audit Skills (26)](#testing-code-review-security-audit-skills) · [Frontend, UI/UX & Design System Skills (32)](#frontend-uiux-design-system-skills) · [DevOps, Cloud, Git & Database Skills (14)](#devops-cloud-git-database-skills) · [SEO, Growth, Writing & Social Skills (14)](#seo-growth-writing-social-skills) · [Browser Automation, Research & Ops Skills (14)](#browser-automation-research-ops-skills) · [Cursor Rules, Copilot Instructions & AGENTS.md (11)](#cursor-rules-copilot-instructions-agentsmd) · [Other AI Agent Skills (3)](#other-ai-agent-skills)
+[Coding, Architecture & Refactoring Skills (22)](#coding-architecture-refactoring-skills) · [Testing, Code Review & Security Audit Skills (26)](#testing-code-review-security-audit-skills) · [Frontend, UI/UX & Design System Skills (33)](#frontend-uiux-design-system-skills) · [DevOps, Cloud, Git & Database Skills (14)](#devops-cloud-git-database-skills) · [SEO, Growth, Writing & Social Skills (14)](#seo-growth-writing-social-skills) · [Browser Automation, Research & Ops Skills (14)](#browser-automation-research-ops-skills) · [Cursor Rules, Copilot Instructions & AGENTS.md (11)](#cursor-rules-copilot-instructions-agentsmd) · [Other AI Agent Skills (3)](#other-ai-agent-skills)
 
 ---
 
@@ -138,6 +139,7 @@
 - [Remove Ai Watermarks](https://github.com/wiltodelta/remove-ai-watermarks) — Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, CLI, and agent skill for SynthID, C2PA, and other AI marks. By... — `★6.8k` · `Python` · `Apache-2.0` · `#agent-skill` `#ai-watermark` `#audio-watermarking`
 - [Scroll Craft](https://github.com/nateherkai/scroll-craft) — An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin. — `★6.6k` · `JavaScript` · `MIT` · `#accessibility` `#agent-skills` `#ai-web-design`
 - [MathModelAgent](https://github.com/jihe520/MathModelAgent) — 专为数学建模设计的 Agent &amp; skills ,自动完成数学建模，生成一份完整的可以直接提交的论文。 An Agent Designed for Mathematical Modeling ,Automatically complete mathmodel and generate a complete paper ready for submission. — `★6.5k` · `TeX` · `#agent` `#llm` `#mathmodel`
+- [OrkasVideoStudio Composition Design Review](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/composition-design-review) — An OrkasVideoStudio agent skill for reviewing video drafts and previews. Inspect the snapshot frame index, open flagged frames at full size and return actionable repair notes. — `★740` · `TypeScript` · `MIT` · [GitHub](https://github.com/Orkas-AI/Orkas-VideoStudio) · `#skill-md` `#video-editing` `#design-review`
 
 ### DevOps, Cloud, Git & Database Skills
 
@@ -280,4 +282,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **136** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **137** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_
