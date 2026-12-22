@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 135,
+  "entry_count": 136,
   "updated_at": "2026-12-22",
   "entries": [
     {
@@ -2918,6 +2918,24 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "maestro-ad-library-skill",
+      "name": "Maestro Ad Library Skill",
+      "url": "https://library.maestrogtm.com/skill.md",
+      "description": "A SKILL.md guide for researching competitor ads with Maestro’s MCP server. It covers finding creative examples, comparing landing pages and using video transcripts in briefs.",
+      "category": "seo-marketing-content",
+      "tags": [
+        "skill",
+        "advertising",
+        "mcp",
+        "research"
+      ],
+      "affiliation": true,
+      "submitted_by": "timkeeeeeen",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-22"
     },
     {
       "slug": "martllm-agent-skills",
