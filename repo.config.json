@@ -5,6 +5,35 @@
   "title": "Awesome AI Skills",
   "emoji": "⚡",
   "tagline": "AI-first curated directory of cross-platform Agent Skills (SKILL.md), rules, and instructions for Claude Code, Codex, Cursor, Copilot, and Antigravity — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
+  "consumer_tagline": "Live-verified directory of cross-platform SKILL.md agent skills for Claude Code, Codex, Cursor & Copilot — weekly star velocity, searchable UI & RSS.",
+  "flagship": false,
+  "starter_picks": [
+    {
+      "slug": "anthropics-skills",
+      "why": "Official Anthropic repository of reusable Agent Skills (SKILL.md)"
+    },
+    {
+      "slug": "obra-superpowers",
+      "why": "Disciplined end-to-end engineering workflow skill framework"
+    },
+    {
+      "slug": "gstack",
+      "why": "Review, QA & safety-guard skills for shipping agent-written code"
+    },
+    {
+      "slug": "agent-skills",
+      "why": "Production-grade software engineering skills for AI coding agents"
+    },
+    {
+      "slug": "taste-skill",
+      "why": "Art-direction & reference-driven taste skills for frontend agents"
+    },
+    {
+      "slug": "impeccable",
+      "why": "Shared UI design & polish vocabulary for coding agents"
+    }
+  ],
+  "remote_mcp_url": "https://awesome-directory-mcp.aipexassistant.workers.dev/mcp",
   "description": "AI-first curated directory of cross-platform Agent Skills (SKILL.md), rules, and instructions for Claude Code, Codex, Cursor, Copilot, and Antigravity — AI agents are first-class citizens with automated CI quality checks & ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
   "short_focus": "Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw & Antigravity",
   "max_inactive_days": 180,
