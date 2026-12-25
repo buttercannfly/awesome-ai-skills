@@ -1,6 +1,6 @@
 # ⚡ Awesome AI Skills
 
-[![Entries](https://img.shields.io/badge/verified_entries-138-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-139-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-skills?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-skills)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-skills/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-skills/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-skills/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`138` active · `135` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`139` active · `136` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,18 +32,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-skills/feed.xml))
 
+- [AxiVault Web3 &amp; MCP Security Skill](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Portable SKILL.md and zero-dependency Python security toolkit for Claude Code, Codex, Cursor, Gemini CLI, and Antigravity covering EVM/EIP-7702 disassembly, MCP tool-poisoning detection, OSV+EPSS package audits, and ERC-7802/MetaMorpho checks. — `★0` · `Python` · `MIT` · `2026-12-25` · `#skill-md` `#security` `#evm`
 - [Viewlify TikTok Skills](https://github.com/benjaminb10/viewlify-mcp) — Claude Code plugin with 3 skills on public TikTok data: find the videos that really break out in a niche and why, get video ideas modeled on real breakouts, and a weekly trend brief of rising formats, hashtags and sounds. — `★1` · `MIT` · `2026-12-23` · `#skills` `#plugin` `#tiktok`
 - [OrkasVideoStudio Composition Design Review](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/composition-design-review) — An OrkasVideoStudio agent skill for reviewing video drafts and previews. Inspect the snapshot frame index, open flagged frames at full size and return actionable repair notes. — `★740` · `TypeScript` · `MIT` · [GitHub](https://github.com/Orkas-AI/Orkas-VideoStudio) · `2026-12-22` · `#skill-md` `#video-editing` `#design-review`
 - [BeReach LinkedIn Prospecting Skills](https://github.com/bereach-ai/linkedin-prospecting-skills) — 6 Claude skills for LinkedIn prospecting and cold email: find the right people, sort them into personas, learn your voice, write invitations, first messages and follow-ups, measure acceptance and replies at 7 days. — `★9` · `MIT` · `2026-12-22` · `#skills` `#linkedin` `#sales`
 - [Maestro Ad Library Skill](https://library.maestrogtm.com/skill.md) — A SKILL.md guide for researching competitor ads with Maestro’s MCP server. It covers finding creative examples, comparing landing pages and using video transcripts in briefs. — `2026-12-22` · `#skill` `#advertising` `#mcp`
 - [MartLLM Agent Skills](https://martllm.com/docs/agent-skills) — Ten installable SKILL.md packages for image, video, music, speech and 3D generation plus OCR and cheapest-model picking; each finds a model, quotes the price, then makes the file. Installs through the open npx skills installer. — `2026-12-22` · `#skill-md` `#image-generation` `#video-generation`
-- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Five installable SKILL.md skills and .claude-plugin marketplace for multilingual medical Q&amp;A, lab reference units, WHO Asia-Pacific nutrition, and zero-auth Remote MCP (https://healthvietnam.com/mcp). — `★6` · `CC-BY-4.0` · `2026-12-21` · `#agent-skills` `#claude-skills` `#health`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Coding, Architecture & Refactoring Skills (22)](#coding-architecture-refactoring-skills) · [Testing, Code Review & Security Audit Skills (26)](#testing-code-review-security-audit-skills) · [Frontend, UI/UX & Design System Skills (33)](#frontend-uiux-design-system-skills) · [DevOps, Cloud, Git & Database Skills (14)](#devops-cloud-git-database-skills) · [SEO, Growth, Writing & Social Skills (15)](#seo-growth-writing-social-skills) · [Browser Automation, Research & Ops Skills (14)](#browser-automation-research-ops-skills) · [Cursor Rules, Copilot Instructions & AGENTS.md (11)](#cursor-rules-copilot-instructions-agentsmd) · [Other AI Agent Skills (3)](#other-ai-agent-skills)
+[Coding, Architecture & Refactoring Skills (22)](#coding-architecture-refactoring-skills) · [Testing, Code Review & Security Audit Skills (27)](#testing-code-review-security-audit-skills) · [Frontend, UI/UX & Design System Skills (33)](#frontend-uiux-design-system-skills) · [DevOps, Cloud, Git & Database Skills (14)](#devops-cloud-git-database-skills) · [SEO, Growth, Writing & Social Skills (15)](#seo-growth-writing-social-skills) · [Browser Automation, Research & Ops Skills (14)](#browser-automation-research-ops-skills) · [Cursor Rules, Copilot Instructions & AGENTS.md (11)](#cursor-rules-copilot-instructions-agentsmd) · [Other AI Agent Skills (3)](#other-ai-agent-skills)
 
 ---
 
@@ -104,6 +104,7 @@
 - [Darwin Skill](https://github.com/alchaincyf/darwin-skill) — 达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 \| Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or revert. — `★7.4k` · `HTML` · `MIT` · `#agent-skills` `#ai-agents` `#autoresearch`
 - [Blender Skills](https://github.com/EL4CTEO/blender-skills) — Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA. — `★7k` · `Python` · `MIT` · `#3d` `#agent-skills` `#ai-agents`
 - [Heizi Shuohua](https://github.com/buttercannfly/heizi-shuohua) — Anti-sycophancy AI roast skill for Claude Code, Cursor, Codex, and Antigravity with evidence-only audits and report cards. — `★6` · `TypeScript` · `MIT` · `#skill-md` `#review` `#audit`
+- [AxiVault Web3 &amp; MCP Security Skill](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Portable SKILL.md and zero-dependency Python security toolkit for Claude Code, Codex, Cursor, Gemini CLI, and Antigravity covering EVM/EIP-7702 disassembly, MCP tool-poisoning detection, OSV+EPSS package audits, and ERC-7802/MetaMorpho checks. — `★0` · `Python` · `MIT` · `#skill-md` `#security` `#evm`
 
 ### Frontend, UI/UX & Design System Skills
 
@@ -283,4 +284,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **138** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-23_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **139** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-25_

@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 138,
-  "updated_at": "2026-12-23",
+  "entry_count": 139,
+  "updated_at": "2026-12-25",
   "entries": [
     {
       "slug": "rea",
@@ -2963,6 +2963,30 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "axivault-x402",
+      "name": "AxiVault Web3 & MCP Security Skill",
+      "url": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
+      "description": "Portable SKILL.md and zero-dependency Python security toolkit for Claude Code, Codex, Cursor, Gemini CLI, and Antigravity covering EVM/EIP-7702 disassembly, MCP tool-poisoning detection, OSV+EPSS package audits, and ERC-7802/MetaMorpho checks.",
+      "category": "testing-review-security",
+      "tags": [
+        "skill-md",
+        "security",
+        "evm",
+        "mcp",
+        "claude-code"
+      ],
+      "github": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "95xp4qk8y5-code",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-25",
+      "pushed_at": "2026-12-25",
+      "stars": 0,
+      "language": "Python"
     },
     {
       "slug": "maestro-ad-library-skill",
