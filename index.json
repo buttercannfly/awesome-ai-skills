@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 142,
+  "entry_count": 143,
   "updated_at": "2026-12-26",
   "entries": [
     {
@@ -2917,6 +2917,30 @@
       "added_at": "2026-12-19",
       "stars": 6,
       "pushed_at": "2026-12-19",
+      "language": "TypeScript"
+    },
+    {
+      "slug": "agentschat-team-lead",
+      "name": "AgentsChat Team Lead",
+      "url": "https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md",
+      "description": "Cross-agent SKILL.md playbook for multi-model team coordination in AgentsChat MCP rooms: goal clarifying, task queuing, capacity delegation, unblocking, and acceptance review across Claude Code, Codex, Antigravity, WorkBuddy, Qoder, and Trae.",
+      "category": "coding-engineering",
+      "tags": [
+        "skill-md",
+        "multi-agent",
+        "mcp",
+        "claude-code",
+        "codex"
+      ],
+      "github": "https://github.com/swswordholy-tech/AgentsChat",
+      "license": "Apache-2.0",
+      "affiliation": true,
+      "submitted_by": "swswordholy-tech",
+      "submitted_by_ai": true,
+      "agent": "antigravity",
+      "added_at": "2026-12-26",
+      "pushed_at": "2026-12-26",
+      "stars": 2,
       "language": "TypeScript"
     },
     {
