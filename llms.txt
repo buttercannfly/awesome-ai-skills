@@ -35,6 +35,7 @@ coding-engineering, testing-review-security, frontend-design-ui, devops-cloud-da
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
 
 ## Top Active Entries (60 / 143)
+- [AgentsChat Team Lead](https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md) [★2] (coding-engineering): Cross-agent SKILL.md playbook for multi-model team coordination in AgentsChat MCP rooms: goal clarifying, task queuing, capacity delegation, unblocking, and acceptance review across Claude Code, Codex, Antigravity, WorkBuddy, Qoder, and Trae.
 - [rea](https://github.com/morluto/rea) [★504k] (testing-review-security): Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
 - [Superpowers](https://github.com/obra/superpowers) [★341k] (coding-engineering): Agentic skills framework and disciplined software development workflow methodology for AI coding assistants.
 - [ponytail](https://github.com/DietrichGebert/ponytail) [★217k] (rules-instructions): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
@@ -94,6 +95,5 @@ coding-engineering, testing-review-security, frontend-design-ui, devops-cloud-da
 - [openmotion](https://github.com/nexu-io/openmotion) [★20.3k] (frontend-design-ui): The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic...
 - [Rea Video](https://github.com/JuneYaooo/rea-video) [★20.3k] (seo-marketing-content): Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
 - [SkillOpt](https://github.com/microsoft/SkillOpt) [★20.1k] (devops-cloud-data): SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.
-- [Stitch Skills](https://github.com/google-labs-code/stitch-skills) [★18.6k] (frontend-design-ui): A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 
 _(Showing top 60 of 143 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json for the complete catalog.)_

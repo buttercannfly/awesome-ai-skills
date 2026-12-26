@@ -28,11 +28,19 @@
 
 ---
 
+## ⭐ Featured & Verified
+
+> Projects displaying a verified `Live-Verified` badge back to this directory.
+
+- [AgentsChat Team Lead](https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md) — Cross-agent SKILL.md playbook for multi-model team coordination in AgentsChat MCP rooms: goal clarifying, task queuing, capacity delegation, unblocking, and acceptance review across Claude Code, Codex, Antigravity, WorkBuddy, Qoder, and Trae. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `#skill-md` `#multi-agent` `#mcp`
+
+---
+
 ## 🔥 Rising & Fresh This Week
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-skills/feed.xml))
 
-- [AgentsChat Team Lead](https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md) — Cross-agent SKILL.md playbook for multi-model team coordination in AgentsChat MCP rooms: goal clarifying, task queuing, capacity delegation, unblocking, and acceptance review across Claude Code, Codex, Antigravity, WorkBuddy, Qoder, and Trae. — `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#skill-md` `#multi-agent` `#mcp`
+- [AgentsChat Team Lead](https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md) — Cross-agent SKILL.md playbook for multi-model team coordination in AgentsChat MCP rooms: goal clarifying, task queuing, capacity delegation, unblocking, and acceptance review across Claude Code, Codex, Antigravity, WorkBuddy, Qoder, and Trae. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#skill-md` `#multi-agent` `#mcp`
 - [Overdrive Lab for Codex](https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/codex/overdrive-lab/SKILL.md) — MIT-licensed Codex skill for drafting, reviewing and scheduling social posts and reading results for authorized brand accounts. Provides Codex setup for a separate paid hosted service with Streamable HTTP and OAuth. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/shifteddevlabs/overdrive-lab-agents) · `2026-12-26` · `#codex` `#skill-md` `#social-media`
 - [Leadsets Agent Skills](https://github.com/leadsets/leadsets-skills) — Open-source SKILL.md workflows for B2B prospecting, contact and company enrichment, work email verification, and hiring-signal research via the Leadsets MCP server. — `★1` · `JavaScript` · `MIT` · `2026-12-25` · `#b2b` `#sales` `#mcp`
 - [Anti-Slop Agent Skills](https://github.com/tehygh-hue/anti-slop-agent-skills) — Two free Agent Skills that rewrite SaaS landing pages and Show HN posts to remove AI filler, fabricated claims and hype, adding real proof, prices and honest limits. — `★0` · `HTML` · `MIT` · `2026-12-25` · `#skill-md` `#agent-skills` `#claude-code`
@@ -53,6 +61,7 @@
 
 ### Coding, Architecture & Refactoring Skills
 
+- [AgentsChat Team Lead](https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md) — Cross-agent SKILL.md playbook for multi-model team coordination in AgentsChat MCP rooms: goal clarifying, task queuing, capacity delegation, unblocking, and acceptance review across Claude Code, Codex, Antigravity, WorkBuddy, Qoder, and Trae. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `#skill-md` `#multi-agent` `#mcp`
 - [Superpowers](https://github.com/obra/superpowers) — Agentic skills framework and disciplined software development workflow methodology for AI coding assistants. — `★341k` · `Shell` · `MIT` · `#skill-md` `#workflow` `#tdd`
 - [Anthropic Skills](https://github.com/anthropics/skills) — Official public repository of reusable Agent Skills (SKILL.md) showing how to package workflows for AI coding agents. — `★210k` · `Python` · `#official` `#skill-md` `#claude`
 - [Agent Skills](https://github.com/addyosmani/agent-skills) — Production-grade engineering skills for AI coding agents. — `★126k` · `JavaScript` · `MIT` · `#agent-skills` `#antigravity` `#claude-code`
@@ -75,7 +84,6 @@
 - [opengame](https://github.com/nexu-io/opengame) — The Super Game Agent — ship your first $100K game with AI. Unity &amp; Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D &amp; mini-games to TapTap, WeChat, Douyin,... — `★7.2k` · `TypeScript` · `Apache-2.0` · `#agent-skills` `#ai-agents` `#ai-game-generator`
 - [Answer Me With Html](https://github.com/QingYunA/answer-me-with-html) — Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。 — `★7k` · `JavaScript` · `MIT` · `#agent-skill` `#ai-agent` `#claude-code`
 - [Gemini Notebook Mcp Cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) — Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills. — `★6.8k` · `Python` · `MIT`
-- [AgentsChat Team Lead](https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md) — Cross-agent SKILL.md playbook for multi-model team coordination in AgentsChat MCP rooms: goal clarifying, task queuing, capacity delegation, unblocking, and acceptance review across Claude Code, Codex, Antigravity, WorkBuddy, Qoder, and Trae. — `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `#skill-md` `#multi-agent` `#mcp`
 
 ### Testing, Code Review & Security Audit Skills
 
