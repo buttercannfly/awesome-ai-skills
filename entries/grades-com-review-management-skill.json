@@ -1,0 +1,10 @@
+{
+  "name": "Grades.com Review Management Skill",
+  "url": "https://github.com/smart-sites/grades-reviews-mcp",
+  "description": "Agent skill for review management with the Grades.com Reviews MCP: find reviews that need a reply, draft replies you confirm, send review requests and check AI Reputation. Ships as a Claude Code plugin and Gemini CLI extension.",
+  "category": "seo-marketing-content",
+  "tags": ["reviews", "review-management", "mcp", "claude-code", "gemini-cli"],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "claude-code"
+}
