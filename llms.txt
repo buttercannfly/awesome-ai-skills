@@ -25,7 +25,7 @@ coding-engineering, testing-review-security, frontend-design-ui, devops-cloud-da
 - Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/submit.schema.json
-- Complete JSON Index (149 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json
+- Complete JSON Index (150 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/entries/_template.json
 
 ## Related Directories
@@ -34,7 +34,7 @@ coding-engineering, testing-review-security, frontend-design-ui, devops-cloud-da
 - https://github.com/buttercannfly/awesome-ai-agents — Autonomous Agents, Browser Agents & Multi-Agent Frameworks
 - https://github.com/buttercannfly/awesome-ai-devtools — CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra
 
-## Top Active Entries (60 / 149)
+## Top Active Entries (60 / 150)
 - [AgentsChat Team Lead](https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md) [★2] (coding-engineering): Cross-agent SKILL.md playbook for multi-model team coordination in AgentsChat MCP rooms: goal clarifying, task queuing, capacity delegation, unblocking, and acceptance review across Claude Code, Codex, Antigravity, WorkBuddy, Qoder, and Trae.
 - [rea](https://github.com/morluto/rea) [★504k] (testing-review-security): Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
 - [Superpowers](https://github.com/obra/superpowers) [★345k] (coding-engineering): Agentic skills framework and disciplined software development workflow methodology for AI coding assistants.
@@ -96,4 +96,4 @@ coding-engineering, testing-review-security, frontend-design-ui, devops-cloud-da
 - [Rea Video](https://github.com/JuneYaooo/rea-video) [★20.3k] (seo-marketing-content): Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
 - [SkillOpt](https://github.com/microsoft/SkillOpt) [★20.1k] (devops-cloud-data): SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.
 
-_(Showing top 60 of 149 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json for the complete catalog.)_
+_(Showing top 60 of 150 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json for the complete catalog.)_

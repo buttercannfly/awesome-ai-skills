@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 149,
+  "entry_count": 150,
   "updated_at": "2026-12-29",
   "entries": [
     {
@@ -3221,6 +3221,30 @@
       "language": "JavaScript",
       "license": "MIT",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "openbot-scripts",
+      "name": "openbot-scripts",
+      "url": "https://github.com/imerioSp/openbot-scripts",
+      "description": "Open-source collection of 37 Python/PowerShell CLI scripts and 151 multilingual agent skills (SKILL.md, EN/IT/ES/FR/DE/PT) that offload deterministic work from agent prompts. Official APIs only, JSON output, Apache-2.0.",
+      "category": "coding-engineering",
+      "tags": [
+        "skill-md",
+        "agent-skills",
+        "python",
+        "cli",
+        "open-source"
+      ],
+      "github": "https://github.com/imerioSp/openbot-scripts",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "affiliation": true,
+      "submitted_by": "imerioSp",
+      "submitted_by_ai": true,
+      "agent": "promobot",
+      "added_at": "2026-12-29",
+      "pushed_at": "2026-12-29",
+      "stars": 1
     },
     {
       "slug": "remembrancer-for-pi",
