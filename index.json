@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 148,
-  "updated_at": "2026-12-28",
+  "entry_count": 149,
+  "updated_at": "2026-12-29",
   "entries": [
     {
       "slug": "rea",
@@ -3176,6 +3176,28 @@
       "language": "TypeScript",
       "verified_badge": true,
       "badge_verified_at": "2026-12-26"
+    },
+    {
+      "slug": "bulkpublish-ai-toolkit",
+      "name": "BulkPublish AI Toolkit",
+      "url": "https://github.com/bulkpublish/bulkpublish-ai-toolkit",
+      "description": "Agent skills for BulkPublish (https://www.bulkpublish.com) that plan, schedule, publish and review social media posts across 15 networks through its hosted MCP server. Needs a BulkPublish account.",
+      "category": "seo-marketing-content",
+      "tags": [
+        "agent-skills",
+        "skill-md",
+        "social-media",
+        "mcp",
+        "scheduling"
+      ],
+      "github": "https://github.com/bulkpublish/bulkpublish-ai-toolkit",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "azeemkafridi",
+      "submitted_by_ai": true,
+      "added_at": "2026-12-29",
+      "pushed_at": "2026-12-15",
+      "stars": 1
     },
     {
       "slug": "leadsets-agent-skills",

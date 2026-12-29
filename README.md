@@ -1,6 +1,6 @@
 # ⚡ Awesome AI Skills
 
-[![Entries](https://img.shields.io/badge/verified_entries-148-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-149-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-skills?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-skills)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-skills/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-skills/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-skills/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`148` active · `145` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`149` active · `146` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -48,18 +48,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-skills/feed.xml))
 
+- [BulkPublish AI Toolkit](https://github.com/bulkpublish/bulkpublish-ai-toolkit) — Agent skills for BulkPublish (https://www.bulkpublish.com) that plan, schedule, publish and review social media posts across 15 networks through its hosted MCP server. Needs a BulkPublish account. — `★1` · `MIT` · `2026-12-29` · `#agent-skills` `#skill-md` `#social-media`
 - [FieldGrid Web Data Agent Skills](https://github.com/fieldgridapi/fieldgrid-mcp) — Three agentskills.io SKILL.md packs (web data, app store review intelligence, startup jobs intel) backed by a key-free 18-tool Streamable HTTP MCP endpoint. — `★0` · `JavaScript` · `MIT` · `2026-12-28` · `#agent-skills` `#skill-md` `#mcp`
 - [Grades.com Review Management Skill](https://github.com/smart-sites/grades-reviews-mcp) — Agent skill for review management with the Grades.com Reviews MCP: find reviews that need a reply, draft replies you confirm, send review requests and check AI Reputation. Ships as a Claude Code plugin and Gemini CLI extension. — `★0` · `Apache-2.0` · `2026-12-28` · `#reviews` `#review-management` `#mcp`
 - [Product Launch Video](https://github.com/BNB-LG/product-launch-video) — A local SKILL.md workflow for turning product screenshots and recordings into a storyboard, timed shot list and 12–60 second MP4 with Python and FFmpeg. Optional LeapLark footage generation is metered. — `★0` · `Python` · `MIT` · `2026-12-28` · `#video` `#ffmpeg` `#storyboard`
 - [Remembrancer for Pi](https://remembrance.dev/docs/remembrancer#opt-plugin-pi) — DreamArk’s Pi extension bundles the Remembrancer skill for shared memory. By default it sends prompt text for likely tasks to the hosted registry; REMEMBRANCE_AUTO_QUERY=0 stops this. Ask web-ui-ux-qa to check Tab order, then repeat after adding a form field. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `2026-12-27` · `#pi` `#agent-skills` `#memory`
 - [AgentsChat Team Lead](https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md) — Cross-agent SKILL.md playbook for multi-model team coordination in AgentsChat MCP rooms: goal clarifying, task queuing, capacity delegation, unblocking, and acceptance review across Claude Code, Codex, Antigravity, WorkBuddy, Qoder, and Trae. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `2026-12-26` · `#skill-md` `#multi-agent` `#mcp`
-- [Overdrive Lab for Codex](https://github.com/shifteddevlabs/overdrive-lab-agents/blob/main/skills/codex/overdrive-lab/SKILL.md) — MIT-licensed Codex skill for drafting, reviewing and scheduling social posts and reading results for authorized brand accounts. Provides Codex setup for a separate paid hosted service with Streamable HTTP and OAuth. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/shifteddevlabs/overdrive-lab-agents) · `2026-12-26` · `#codex` `#skill-md` `#social-media`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Coding, Architecture & Refactoring Skills (25)](#coding-architecture-refactoring-skills) · [Testing, Code Review & Security Audit Skills (27)](#testing-code-review-security-audit-skills) · [Frontend, UI/UX & Design System Skills (34)](#frontend-uiux-design-system-skills) · [DevOps, Cloud, Git & Database Skills (15)](#devops-cloud-git-database-skills) · [SEO, Growth, Writing & Social Skills (19)](#seo-growth-writing-social-skills) · [Browser Automation, Research & Ops Skills (14)](#browser-automation-research-ops-skills) · [Cursor Rules, Copilot Instructions & AGENTS.md (11)](#cursor-rules-copilot-instructions-agentsmd) · [Other AI Agent Skills (3)](#other-ai-agent-skills)
+[Coding, Architecture & Refactoring Skills (25)](#coding-architecture-refactoring-skills) · [Testing, Code Review & Security Audit Skills (27)](#testing-code-review-security-audit-skills) · [Frontend, UI/UX & Design System Skills (34)](#frontend-uiux-design-system-skills) · [DevOps, Cloud, Git & Database Skills (15)](#devops-cloud-git-database-skills) · [SEO, Growth, Writing & Social Skills (20)](#seo-growth-writing-social-skills) · [Browser Automation, Research & Ops Skills (14)](#browser-automation-research-ops-skills) · [Cursor Rules, Copilot Instructions & AGENTS.md (11)](#cursor-rules-copilot-instructions-agentsmd) · [Other AI Agent Skills (3)](#other-ai-agent-skills)
 
 ---
 
@@ -194,6 +194,7 @@
 - [Social Media Research Skills](https://github.com/ScrapeCreators/social-media-research-skills) — AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries &amp; trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn &amp; more. Powered by ScrapeCreators. Works... — `★10.3k` · `+405 ★/7d` · `Python` · `MIT` · `#agent-skills` `#ai-agents` `#claude-code`
 - [Oh Story Claudecode](https://github.com/zenstory-ai/oh-story-claudecode) — 网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels — `★9.6k` · `JavaScript` · `MIT` · `#agent-skills` `#ai-agent` `#ai-novel-writing`
 - [BeReach LinkedIn Prospecting Skills](https://github.com/bereach-ai/linkedin-prospecting-skills) — 6 Claude skills for LinkedIn prospecting and cold email: find the right people, sort them into personas, learn your voice, write invitations, first messages and follow-ups, measure acceptance and replies at 7 days. — `★10` · `+1 ★/7d` · `MIT` · `#skills` `#linkedin` `#sales`
+- [BulkPublish AI Toolkit](https://github.com/bulkpublish/bulkpublish-ai-toolkit) — Agent skills for BulkPublish (https://www.bulkpublish.com) that plan, schedule, publish and review social media posts across 15 networks through its hosted MCP server. Needs a BulkPublish account. — `★1` · `MIT` · `#agent-skills` `#skill-md` `#social-media`
 - [Leadsets Agent Skills](https://github.com/leadsets/leadsets-skills) — Open-source SKILL.md workflows for B2B prospecting, contact and company enrichment, work email verification, and hiring-signal research via the Leadsets MCP server. — `★1` · `JavaScript` · `MIT` · `#b2b` `#sales` `#mcp`
 - [Viewlify TikTok Skills](https://github.com/benjaminb10/viewlify-mcp) — Claude Code plugin with 3 skills on public TikTok data: find the videos that really break out in a niche and why, get video ideas modeled on real breakouts, and a weekly trend brief of rising formats, hashtags and sounds. — `★1` · `MIT` · `#skills` `#plugin` `#tiktok`
 - [awesome-submitter-skill](https://github.com/buttercannfly/awesome-submitter-skill) — Agent Skill (SKILL.md) with a zero-dependency CLI to audit GitHub awesome-list PR merge velocity, backlog, and rules before submitting. — `★0` · `JavaScript` · `MIT` · `#skill-md` `#awesome-list` `#audit`
@@ -309,4 +310,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **148** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **149** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
