@@ -1,0 +1,20 @@
+{
+  "name": "openbot-scripts",
+  "url": "https://github.com/imerioSp/openbot-scripts",
+  "description": "Open-source collection of 37 Python/PowerShell CLI scripts and 151 multilingual agent skills (SKILL.md, EN/IT/ES/FR/DE/PT) that offload deterministic work from agent prompts. Official APIs only, JSON output, Apache-2.0.",
+  "category": "coding-engineering",
+  "tags": [
+    "skill-md",
+    "agent-skills",
+    "python",
+    "cli",
+    "open-source"
+  ],
+  "github": "https://github.com/imerioSp/openbot-scripts",
+  "license": "Apache-2.0",
+  "language": "Python",
+  "affiliation": true,
+  "submitted_by": "imerioSp",
+  "submitted_by_ai": true,
+  "agent": "promobot"
+}
