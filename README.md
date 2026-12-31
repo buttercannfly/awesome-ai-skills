@@ -1,6 +1,6 @@
 # ⚡ Awesome AI Skills
 
-[![Entries](https://img.shields.io/badge/verified_entries-151-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-152-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-skills?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-skills)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-skills/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-skills/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-skills/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`151` active · `148` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`152` active · `149` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -48,18 +48,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-skills/feed.xml))
 
+- [ward-audit](https://github.com/whereisdw/ward) — Cross-platform SKILL.md and read-only Rust CLI that audits local Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network hosts with zero telemetry. — `★2` · `Rust` · `MIT` · `2026-12-31` · `#skill-md` `#security` `#audit`
 - [Claude Code Breaking Changes](https://github.com/whereisdw/claude-code-breaking-changes) — Read-only SKILL.md and Claude Code plugin that checks local Claude Code settings, hooks, and MCP configs against official CLI breaking changes. — `★0` · `MIT` · `2026-12-31` · `#claude-code` `#skill-md` `#breaking-changes`
 - [BulkPublish AI Toolkit](https://github.com/bulkpublish/bulkpublish-ai-toolkit) — Agent skills for BulkPublish (https://www.bulkpublish.com) that plan, schedule, publish and review social media posts across 15 networks through its hosted MCP server. Needs a BulkPublish account. — `★1` · `MIT` · `2026-12-29` · `#agent-skills` `#skill-md` `#social-media`
 - [openbot-scripts](https://github.com/imerioSp/openbot-scripts) — Open-source collection of 37 Python/PowerShell CLI scripts and 151 multilingual agent skills (SKILL.md, EN/IT/ES/FR/DE/PT) that offload deterministic work from agent prompts. Official APIs only, JSON output, Apache-2.0. — `★1` · `Python` · `Apache-2.0` · `2026-12-29` · `#skill-md` `#agent-skills` `#python`
 - [Product Launch Video](https://github.com/BNB-LG/product-launch-video) — Turn product screenshots and recordings into a storyboard, timed shot list and MP4 locally with Python and FFmpeg. Version 1.0.1 disables new paid jobs and retains estimates and recovery for accepted tasks. — `★0` · `Python` · `MIT` · `2026-12-29` · `#video` `#ffmpeg` `#storyboard`
 - [FieldGrid Web Data Agent Skills](https://github.com/fieldgridapi/fieldgrid-mcp) — Three agentskills.io SKILL.md packs (web data, app store review intelligence, startup jobs intel) backed by a key-free 18-tool Streamable HTTP MCP endpoint. — `★0` · `JavaScript` · `MIT` · `2026-12-28` · `#agent-skills` `#skill-md` `#mcp`
-- [Grades.com Review Management Skill](https://github.com/smart-sites/grades-reviews-mcp) — Agent skill for review management with the Grades.com Reviews MCP: find reviews that need a reply, draft replies you confirm, send review requests and check AI Reputation. Ships as a Claude Code plugin and Gemini CLI extension. — `★0` · `Apache-2.0` · `2026-12-28` · `#reviews` `#review-management` `#mcp`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Coding, Architecture & Refactoring Skills (26)](#coding-architecture-refactoring-skills) · [Testing, Code Review & Security Audit Skills (27)](#testing-code-review-security-audit-skills) · [Frontend, UI/UX & Design System Skills (34)](#frontend-uiux-design-system-skills) · [DevOps, Cloud, Git & Database Skills (15)](#devops-cloud-git-database-skills) · [SEO, Growth, Writing & Social Skills (20)](#seo-growth-writing-social-skills) · [Browser Automation, Research & Ops Skills (14)](#browser-automation-research-ops-skills) · [Cursor Rules, Copilot Instructions & AGENTS.md (11)](#cursor-rules-copilot-instructions-agentsmd) · [Other AI Agent Skills (4)](#other-ai-agent-skills)
+[Coding, Architecture & Refactoring Skills (26)](#coding-architecture-refactoring-skills) · [Testing, Code Review & Security Audit Skills (28)](#testing-code-review-security-audit-skills) · [Frontend, UI/UX & Design System Skills (34)](#frontend-uiux-design-system-skills) · [DevOps, Cloud, Git & Database Skills (15)](#devops-cloud-git-database-skills) · [SEO, Growth, Writing & Social Skills (20)](#seo-growth-writing-social-skills) · [Browser Automation, Research & Ops Skills (14)](#browser-automation-research-ops-skills) · [Cursor Rules, Copilot Instructions & AGENTS.md (11)](#cursor-rules-copilot-instructions-agentsmd) · [Other AI Agent Skills (4)](#other-ai-agent-skills)
 
 ---
 
@@ -124,6 +124,7 @@
 - [Fast Anything](https://github.com/EL4CTEO/fast-anything) — Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. — `★7.9k` · `Rust` · `Apache-2.0` · `#agent-skills` `#ai-agents` `#benchmark`
 - [Darwin Skill](https://github.com/alchaincyf/darwin-skill) — 达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 \| Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or revert. — `★7.5k` · `+94 ★/7d` · `HTML` · `MIT` · `#agent-skills` `#ai-agents` `#autoresearch`
 - [Heizi Shuohua](https://github.com/buttercannfly/heizi-shuohua) — Anti-sycophancy AI roast skill for Claude Code, Cursor, Codex, and Antigravity with evidence-only audits and report cards. — `★6` · `TypeScript` · `MIT` · `#skill-md` `#review` `#audit`
+- [ward-audit](https://github.com/whereisdw/ward) — Cross-platform SKILL.md and read-only Rust CLI that audits local Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network hosts with zero telemetry. — `★2` · `Rust` · `MIT` · `#skill-md` `#security` `#audit`
 - [AxiVault Web3 &amp; MCP Security Skill](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Portable SKILL.md and zero-dependency Python security toolkit for Claude Code, Codex, Cursor, Gemini CLI, and Antigravity covering EVM/EIP-7702 disassembly, MCP tool-poisoning detection, OSV+EPSS package audits, and ERC-7802/MetaMorpho checks. — `★0` · `Python` · `MIT` · `#skill-md` `#security` `#evm`
 
 ### Frontend, UI/UX & Design System Skills
@@ -312,4 +313,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **151** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **152** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
