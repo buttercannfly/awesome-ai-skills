@@ -1,0 +1,14 @@
+{
+  "name": "chronovm-swarm",
+  "url": "https://github.com/apenugon/chronovm",
+  "description": "Cross-platform SKILL.md agent skill (npx skills add apenugon/chronovm) for booting, forking, live-scaling, and 3-way merging bare-metal Linux 6.12 KVM microVM sandboxes via MCP, Python, or TypeScript.",
+  "category": "devops-cloud-data",
+  "tags": [
+    "skill",
+    "sandbox",
+    "microvm",
+    "mcp",
+    "ai-agents"
+  ],
+  "affiliation": true
+}
