@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json"
     }
   ],
-  "entry_count": 154,
+  "entry_count": 155,
   "updated_at": "2026-12-31",
   "entries": [
     {
@@ -3386,6 +3386,28 @@
       "agent": "antigravity",
       "added_at": "2026-12-25",
       "pushed_at": "2026-12-25",
+      "stars": 0,
+      "language": "Python"
+    },
+    {
+      "slug": "chronovm-swarm",
+      "name": "chronovm-swarm",
+      "url": "https://github.com/apenugon/chronovm",
+      "description": "Cross-platform SKILL.md agent skill (npx skills add apenugon/chronovm) for booting, forking, live-scaling, and 3-way merging bare-metal Linux 6.12 KVM microVM sandboxes via MCP, Python, or TypeScript.",
+      "category": "devops-cloud-data",
+      "tags": [
+        "skill",
+        "sandbox",
+        "microvm",
+        "mcp",
+        "ai-agents"
+      ],
+      "github": "https://github.com/apenugon/chronovm",
+      "affiliation": true,
+      "submitted_by": "apenugon",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-31",
+      "pushed_at": "2026-12-31",
       "stars": 0,
       "language": "Python"
     },

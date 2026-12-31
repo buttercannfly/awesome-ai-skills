@@ -1,6 +1,6 @@
 # ⚡ Awesome AI Skills
 
-[![Entries](https://img.shields.io/badge/verified_entries-154-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-155-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-skills?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-skills)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-skills/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-skills/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-skills/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`154` active · `151` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`155` active · `152` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -53,14 +53,14 @@
 - [Claude Code Breaking Changes](https://github.com/whereisdw/claude-code-breaking-changes) — Read-only SKILL.md and Claude Code plugin that checks local Claude Code settings, hooks, and MCP configs against official CLI breaking changes. — `★0` · `MIT` · `2026-12-31` · `#claude-code` `#skill-md` `#breaking-changes`
 - [Measure an AI execution](https://github.com/neomundi-io/neomundi-measurement-mcp/tree/main/skills/measure-execution) — Helps an agent request a behavioral measurement and distinguish an unavailable signal from a measured value. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/neomundi-io/neomundi-measurement-mcp) · `2026-12-31` · `#agent-skills` `#evaluation`
 - [ShipSkeptic](https://github.com/forrestsweet/shipskeptic) — Portable Agent Skill and read-only GitHub launch preflight for Python 3.9+, covering README clarity, first-run evidence, CI, tests, licensing, and trust signals without executing target code. — ✨ `Verified` · `★0` · `JavaScript` · `MIT` · `2026-12-31` · `#skill-md` `#agent-skills` `#codex`
+- [chronovm-swarm](https://github.com/apenugon/chronovm) — Cross-platform SKILL.md agent skill (npx skills add apenugon/chronovm) for booting, forking, live-scaling, and 3-way merging bare-metal Linux 6.12 KVM microVM sandboxes via MCP, Python, or TypeScript. — `★0` · `Python` · `2026-12-31` · `#skill` `#sandbox` `#microvm`
 - [BulkPublish AI Toolkit](https://github.com/bulkpublish/bulkpublish-ai-toolkit) — Agent skills for BulkPublish (https://www.bulkpublish.com) that plan, schedule, publish and review social media posts across 15 networks through its hosted MCP server. Needs a BulkPublish account. — `★1` · `MIT` · `2026-12-29` · `#agent-skills` `#skill-md` `#social-media`
-- [openbot-scripts](https://github.com/imerioSp/openbot-scripts) — Open-source collection of 37 Python/PowerShell CLI scripts and 151 multilingual agent skills (SKILL.md, EN/IT/ES/FR/DE/PT) that offload deterministic work from agent prompts. Official APIs only, JSON output, Apache-2.0. — `★1` · `Python` · `Apache-2.0` · `2026-12-29` · `#skill-md` `#agent-skills` `#python`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Coding, Architecture & Refactoring Skills (26)](#coding-architecture-refactoring-skills) · [Testing, Code Review & Security Audit Skills (30)](#testing-code-review-security-audit-skills) · [Frontend, UI/UX & Design System Skills (34)](#frontend-uiux-design-system-skills) · [DevOps, Cloud, Git & Database Skills (15)](#devops-cloud-git-database-skills) · [SEO, Growth, Writing & Social Skills (20)](#seo-growth-writing-social-skills) · [Browser Automation, Research & Ops Skills (14)](#browser-automation-research-ops-skills) · [Cursor Rules, Copilot Instructions & AGENTS.md (11)](#cursor-rules-copilot-instructions-agentsmd) · [Other AI Agent Skills (4)](#other-ai-agent-skills)
+[Coding, Architecture & Refactoring Skills (26)](#coding-architecture-refactoring-skills) · [Testing, Code Review & Security Audit Skills (30)](#testing-code-review-security-audit-skills) · [Frontend, UI/UX & Design System Skills (34)](#frontend-uiux-design-system-skills) · [DevOps, Cloud, Git & Database Skills (16)](#devops-cloud-git-database-skills) · [SEO, Growth, Writing & Social Skills (20)](#seo-growth-writing-social-skills) · [Browser Automation, Research & Ops Skills (14)](#browser-automation-research-ops-skills) · [Cursor Rules, Copilot Instructions & AGENTS.md (11)](#cursor-rules-copilot-instructions-agentsmd) · [Other AI Agent Skills (4)](#other-ai-agent-skills)
 
 ---
 
@@ -183,6 +183,7 @@
 - [skills](https://github.com/remotion-dev/skills) — Skills — open-source project hosted on GitHub. — `★10.5k` · `+561 ★/7d` · `TypeScript`
 - [Geo Sleuth](https://github.com/Oldcircle/geo-sleuth) — An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and... — `★9.1k` · `+339 ★/7d` · `Python` · `MIT` · `#agent-skills` `#ai-agents` `#claude-code`
 - [yao](https://github.com/YaoApp/yao) — All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self-hosted. — `★8.4k` · `+11 ★/7d` · `Go` · `#agent-harness` `#agent-orchestration` `#agent-skills`
+- [chronovm-swarm](https://github.com/apenugon/chronovm) — Cross-platform SKILL.md agent skill (npx skills add apenugon/chronovm) for booting, forking, live-scaling, and 3-way merging bare-metal Linux 6.12 KVM microVM sandboxes via MCP, Python, or TypeScript. — `★0` · `Python` · `#skill` `#sandbox` `#microvm`
 - [FieldGrid Web Data Agent Skills](https://github.com/fieldgridapi/fieldgrid-mcp) — Three agentskills.io SKILL.md packs (web data, app store review intelligence, startup jobs intel) backed by a key-free 18-tool Streamable HTTP MCP endpoint. — `★0` · `JavaScript` · `MIT` · `#agent-skills` `#skill-md` `#mcp`
 
 ### SEO, Growth, Writing & Social Skills
@@ -316,4 +317,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **154** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **155** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
