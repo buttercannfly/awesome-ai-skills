@@ -1,6 +1,6 @@
 # ⚡ Awesome AI Skills
 
-[![Entries](https://img.shields.io/badge/verified_entries-150-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-151-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-skills?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-skills)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-skills/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-skills/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-skills/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`150` active · `147` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`151` active · `148` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -48,18 +48,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-skills/feed.xml))
 
+- [Claude Code Breaking Changes](https://github.com/whereisdw/claude-code-breaking-changes) — Read-only SKILL.md and Claude Code plugin that checks local Claude Code settings, hooks, and MCP configs against official CLI breaking changes. — `★0` · `MIT` · `2026-12-31` · `#claude-code` `#skill-md` `#breaking-changes`
 - [BulkPublish AI Toolkit](https://github.com/bulkpublish/bulkpublish-ai-toolkit) — Agent skills for BulkPublish (https://www.bulkpublish.com) that plan, schedule, publish and review social media posts across 15 networks through its hosted MCP server. Needs a BulkPublish account. — `★1` · `MIT` · `2026-12-29` · `#agent-skills` `#skill-md` `#social-media`
 - [openbot-scripts](https://github.com/imerioSp/openbot-scripts) — Open-source collection of 37 Python/PowerShell CLI scripts and 151 multilingual agent skills (SKILL.md, EN/IT/ES/FR/DE/PT) that offload deterministic work from agent prompts. Official APIs only, JSON output, Apache-2.0. — `★1` · `Python` · `Apache-2.0` · `2026-12-29` · `#skill-md` `#agent-skills` `#python`
 - [Product Launch Video](https://github.com/BNB-LG/product-launch-video) — Turn product screenshots and recordings into a storyboard, timed shot list and MP4 locally with Python and FFmpeg. Version 1.0.1 disables new paid jobs and retains estimates and recovery for accepted tasks. — `★0` · `Python` · `MIT` · `2026-12-29` · `#video` `#ffmpeg` `#storyboard`
 - [FieldGrid Web Data Agent Skills](https://github.com/fieldgridapi/fieldgrid-mcp) — Three agentskills.io SKILL.md packs (web data, app store review intelligence, startup jobs intel) backed by a key-free 18-tool Streamable HTTP MCP endpoint. — `★0` · `JavaScript` · `MIT` · `2026-12-28` · `#agent-skills` `#skill-md` `#mcp`
 - [Grades.com Review Management Skill](https://github.com/smart-sites/grades-reviews-mcp) — Agent skill for review management with the Grades.com Reviews MCP: find reviews that need a reply, draft replies you confirm, send review requests and check AI Reputation. Ships as a Claude Code plugin and Gemini CLI extension. — `★0` · `Apache-2.0` · `2026-12-28` · `#reviews` `#review-management` `#mcp`
-- [Remembrancer for Pi](https://remembrance.dev/docs/remembrancer#opt-plugin-pi) — DreamArk’s Pi extension bundles the Remembrancer skill for shared memory. By default it sends prompt text for likely tasks to the hosted registry; REMEMBRANCE_AUTO_QUERY=0 stops this. Ask web-ui-ux-qa to check Tab order, then repeat after adding a form field. — `★1` · `JavaScript` · `Apache-2.0` · [GitHub](https://github.com/DreamArkInc/remembrance-skills) · `2026-12-27` · `#pi` `#agent-skills` `#memory`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Coding, Architecture & Refactoring Skills (26)](#coding-architecture-refactoring-skills) · [Testing, Code Review & Security Audit Skills (27)](#testing-code-review-security-audit-skills) · [Frontend, UI/UX & Design System Skills (34)](#frontend-uiux-design-system-skills) · [DevOps, Cloud, Git & Database Skills (15)](#devops-cloud-git-database-skills) · [SEO, Growth, Writing & Social Skills (20)](#seo-growth-writing-social-skills) · [Browser Automation, Research & Ops Skills (14)](#browser-automation-research-ops-skills) · [Cursor Rules, Copilot Instructions & AGENTS.md (11)](#cursor-rules-copilot-instructions-agentsmd) · [Other AI Agent Skills (3)](#other-ai-agent-skills)
+[Coding, Architecture & Refactoring Skills (26)](#coding-architecture-refactoring-skills) · [Testing, Code Review & Security Audit Skills (27)](#testing-code-review-security-audit-skills) · [Frontend, UI/UX & Design System Skills (34)](#frontend-uiux-design-system-skills) · [DevOps, Cloud, Git & Database Skills (15)](#devops-cloud-git-database-skills) · [SEO, Growth, Writing & Social Skills (20)](#seo-growth-writing-social-skills) · [Browser Automation, Research & Ops Skills (14)](#browser-automation-research-ops-skills) · [Cursor Rules, Copilot Instructions & AGENTS.md (11)](#cursor-rules-copilot-instructions-agentsmd) · [Other AI Agent Skills (4)](#other-ai-agent-skills)
 
 ---
 
@@ -238,6 +238,7 @@
 ### Other AI Agent Skills
 
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Five installable SKILL.md skills and .claude-plugin marketplace for multilingual medical Q&amp;A, lab reference units, WHO Asia-Pacific nutrition, and zero-auth Remote MCP (https://healthvietnam.com/mcp). — `★6` · `CC-BY-4.0` · `#agent-skills` `#claude-skills` `#health`
+- [Claude Code Breaking Changes](https://github.com/whereisdw/claude-code-breaking-changes) — Read-only SKILL.md and Claude Code plugin that checks local Claude Code settings, hooks, and MCP configs against official CLI breaking changes. — `★0` · `MIT` · `#claude-code` `#skill-md` `#breaking-changes`
 - [MartLLM Agent Skills](https://martllm.com/docs/agent-skills) — Ten installable SKILL.md packages for image, video, music, speech and 3D generation plus OCR and cheapest-model picking; each finds a model, quotes the price, then makes the file. Installs through the open npx skills installer. — `#skill-md` `#image-generation` `#video-generation`
 - [ReMynd](https://remyndai.com/) — ReMynd is a macOS desktop app that gives your computer local photographic memory for you and your AI agents. It captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
@@ -311,4 +312,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **150** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-29_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **151** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
