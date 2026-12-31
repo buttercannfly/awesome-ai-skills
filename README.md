@@ -33,6 +33,7 @@
 > Projects displaying a verified `Live-Verified` badge back to this directory.
 
 - [AgentsChat Team Lead](https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md) — Cross-agent SKILL.md playbook for multi-model team coordination in AgentsChat MCP rooms: goal clarifying, task queuing, capacity delegation, unblocking, and acceptance review across Claude Code, Codex, Antigravity, WorkBuddy, Qoder, and Trae. — ✨ `Verified` · `★2` · `TypeScript` · `Apache-2.0` · [GitHub](https://github.com/swswordholy-tech/AgentsChat) · `#skill-md` `#multi-agent` `#mcp`
+- [ShipSkeptic](https://github.com/forrestsweet/shipskeptic) — Portable Agent Skill and read-only GitHub launch preflight for Python 3.9+, covering README clarity, first-run evidence, CI, tests, licensing, and trust signals without executing target code. — ✨ `Verified` · `★0` · `JavaScript` · `MIT` · `#skill-md` `#agent-skills` `#codex`
 
 ---
 
@@ -50,7 +51,7 @@
 
 - [ward-audit](https://github.com/whereisdw/ward) — Cross-platform SKILL.md and read-only Rust CLI that audits local Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network hosts with zero telemetry. — `★2` · `Rust` · `MIT` · `2026-12-31` · `#skill-md` `#security` `#audit`
 - [Claude Code Breaking Changes](https://github.com/whereisdw/claude-code-breaking-changes) — Read-only SKILL.md and Claude Code plugin that checks local Claude Code settings, hooks, and MCP configs against official CLI breaking changes. — `★0` · `MIT` · `2026-12-31` · `#claude-code` `#skill-md` `#breaking-changes`
-- [ShipSkeptic](https://github.com/forrestsweet/shipskeptic) — Portable Agent Skill and read-only GitHub launch preflight for Python 3.9+, covering README clarity, first-run evidence, CI, tests, licensing, and trust signals without executing target code. — `★0` · `JavaScript` · `MIT` · `2026-12-31` · `#skill-md` `#agent-skills` `#codex`
+- [ShipSkeptic](https://github.com/forrestsweet/shipskeptic) — Portable Agent Skill and read-only GitHub launch preflight for Python 3.9+, covering README clarity, first-run evidence, CI, tests, licensing, and trust signals without executing target code. — ✨ `Verified` · `★0` · `JavaScript` · `MIT` · `2026-12-31` · `#skill-md` `#agent-skills` `#codex`
 - [BulkPublish AI Toolkit](https://github.com/bulkpublish/bulkpublish-ai-toolkit) — Agent skills for BulkPublish (https://www.bulkpublish.com) that plan, schedule, publish and review social media posts across 15 networks through its hosted MCP server. Needs a BulkPublish account. — `★1` · `MIT` · `2026-12-29` · `#agent-skills` `#skill-md` `#social-media`
 - [openbot-scripts](https://github.com/imerioSp/openbot-scripts) — Open-source collection of 37 Python/PowerShell CLI scripts and 151 multilingual agent skills (SKILL.md, EN/IT/ES/FR/DE/PT) that offload deterministic work from agent prompts. Official APIs only, JSON output, Apache-2.0. — `★1` · `Python` · `Apache-2.0` · `2026-12-29` · `#skill-md` `#agent-skills` `#python`
 - [Product Launch Video](https://github.com/BNB-LG/product-launch-video) — Turn product screenshots and recordings into a storyboard, timed shot list and MP4 locally with Python and FFmpeg. Version 1.0.1 disables new paid jobs and retains estimates and recovery for accepted tasks. — `★0` · `Python` · `MIT` · `2026-12-29` · `#video` `#ffmpeg` `#storyboard`
@@ -98,6 +99,7 @@
 
 ### Testing, Code Review & Security Audit Skills
 
+- [ShipSkeptic](https://github.com/forrestsweet/shipskeptic) — Portable Agent Skill and read-only GitHub launch preflight for Python 3.9+, covering README clarity, first-run evidence, CI, tests, licensing, and trust signals without executing target code. — ✨ `Verified` · `★0` · `JavaScript` · `MIT` · `#skill-md` `#agent-skills` `#codex`
 - [rea](https://github.com/morluto/rea) — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools — `★504k` · `TypeScript` · `MIT` · `#agent-skills` `#ai` `#android`
 - [gstack](https://github.com/garrytan/gstack) — Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. — `★145k` · `TypeScript` · `MIT` · `#agent-skills` `#ai-agents` `#claude-code`
 - [impeccable](https://github.com/pbakaus/impeccable) — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. — `★128k` · `Rust` · `Apache-2.0` · `#agent-skills` `#ai` `#anti-slop`
@@ -126,7 +128,6 @@
 - [Heizi Shuohua](https://github.com/buttercannfly/heizi-shuohua) — Anti-sycophancy AI roast skill for Claude Code, Cursor, Codex, and Antigravity with evidence-only audits and report cards. — `★6` · `TypeScript` · `MIT` · `#skill-md` `#review` `#audit`
 - [ward-audit](https://github.com/whereisdw/ward) — Cross-platform SKILL.md and read-only Rust CLI that audits local Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network hosts with zero telemetry. — `★2` · `Rust` · `MIT` · `#skill-md` `#security` `#audit`
 - [AxiVault Web3 &amp; MCP Security Skill](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Portable SKILL.md and zero-dependency Python security toolkit for Claude Code, Codex, Cursor, Gemini CLI, and Antigravity covering EVM/EIP-7702 disassembly, MCP tool-poisoning detection, OSV+EPSS package audits, and ERC-7802/MetaMorpho checks. — `★0` · `Python` · `MIT` · `#skill-md` `#security` `#evm`
-- [ShipSkeptic](https://github.com/forrestsweet/shipskeptic) — Portable Agent Skill and read-only GitHub launch preflight for Python 3.9+, covering README clarity, first-run evidence, CI, tests, licensing, and trust signals without executing target code. — `★0` · `JavaScript` · `MIT` · `#skill-md` `#agent-skills` `#codex`
 
 ### Frontend, UI/UX & Design System Skills
 

@@ -36,6 +36,7 @@ coding-engineering, testing-review-security, frontend-design-ui, devops-cloud-da
 
 ## Top Active Entries (60 / 153)
 - [AgentsChat Team Lead](https://github.com/swswordholy-tech/AgentsChat/blob/main/mcp-plugin/skills/agentschat-team-lead/SKILL.md) [★2] (coding-engineering): Cross-agent SKILL.md playbook for multi-model team coordination in AgentsChat MCP rooms: goal clarifying, task queuing, capacity delegation, unblocking, and acceptance review across Claude Code, Codex, Antigravity, WorkBuddy, Qoder, and Trae.
+- [ShipSkeptic](https://github.com/forrestsweet/shipskeptic) [★0] (testing-review-security): Portable Agent Skill and read-only GitHub launch preflight for Python 3.9+, covering README clarity, first-run evidence, CI, tests, licensing, and trust signals without executing target code.
 - [rea](https://github.com/morluto/rea) [★504k] (testing-review-security): Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
 - [Superpowers](https://github.com/obra/superpowers) [★345k] (coding-engineering): Agentic skills framework and disciplined software development workflow methodology for AI coding assistants.
 - [ponytail](https://github.com/DietrichGebert/ponytail) [★221k] (rules-instructions): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
@@ -94,6 +95,5 @@ coding-engineering, testing-review-security, frontend-design-ui, devops-cloud-da
 - [Notebooklm Py](https://github.com/teng-lin/notebooklm-py) [★20.6k] (frontend-design-ui): Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude...
 - [openmotion](https://github.com/nexu-io/openmotion) [★20.3k] (frontend-design-ui): The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic...
 - [Rea Video](https://github.com/JuneYaooo/rea-video) [★20.3k] (seo-marketing-content): Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
-- [SkillOpt](https://github.com/microsoft/SkillOpt) [★20.1k] (devops-cloud-data): SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.
 
 _(Showing top 60 of 153 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json for the complete catalog.)_

@@ -3547,7 +3547,9 @@
       "added_at": "2026-12-31",
       "pushed_at": "2026-12-31",
       "stars": 0,
-      "language": "JavaScript"
+      "language": "JavaScript",
+      "verified_badge": true,
+      "badge_verified_at": "2026-12-31"
     },
     {
       "slug": "maestro-ad-library-skill",
