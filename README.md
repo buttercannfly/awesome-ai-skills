@@ -1,6 +1,6 @@
 # ⚡ Awesome AI Skills
 
-[![Entries](https://img.shields.io/badge/verified_entries-153-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-154-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-skills?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-skills)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-skills/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-skills/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-skills/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-skills/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`153` active · `150` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`154` active · `151` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -51,16 +51,16 @@
 
 - [ward-audit](https://github.com/whereisdw/ward) — Cross-platform SKILL.md and read-only Rust CLI that audits local Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network hosts with zero telemetry. — `★2` · `Rust` · `MIT` · `2026-12-31` · `#skill-md` `#security` `#audit`
 - [Claude Code Breaking Changes](https://github.com/whereisdw/claude-code-breaking-changes) — Read-only SKILL.md and Claude Code plugin that checks local Claude Code settings, hooks, and MCP configs against official CLI breaking changes. — `★0` · `MIT` · `2026-12-31` · `#claude-code` `#skill-md` `#breaking-changes`
+- [Measure an AI execution](https://github.com/neomundi-io/neomundi-measurement-mcp/tree/main/skills/measure-execution) — Helps an agent request a behavioral measurement and distinguish an unavailable signal from a measured value. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/neomundi-io/neomundi-measurement-mcp) · `2026-12-31` · `#agent-skills` `#evaluation`
 - [ShipSkeptic](https://github.com/forrestsweet/shipskeptic) — Portable Agent Skill and read-only GitHub launch preflight for Python 3.9+, covering README clarity, first-run evidence, CI, tests, licensing, and trust signals without executing target code. — ✨ `Verified` · `★0` · `JavaScript` · `MIT` · `2026-12-31` · `#skill-md` `#agent-skills` `#codex`
 - [BulkPublish AI Toolkit](https://github.com/bulkpublish/bulkpublish-ai-toolkit) — Agent skills for BulkPublish (https://www.bulkpublish.com) that plan, schedule, publish and review social media posts across 15 networks through its hosted MCP server. Needs a BulkPublish account. — `★1` · `MIT` · `2026-12-29` · `#agent-skills` `#skill-md` `#social-media`
 - [openbot-scripts](https://github.com/imerioSp/openbot-scripts) — Open-source collection of 37 Python/PowerShell CLI scripts and 151 multilingual agent skills (SKILL.md, EN/IT/ES/FR/DE/PT) that offload deterministic work from agent prompts. Official APIs only, JSON output, Apache-2.0. — `★1` · `Python` · `Apache-2.0` · `2026-12-29` · `#skill-md` `#agent-skills` `#python`
-- [Product Launch Video](https://github.com/BNB-LG/product-launch-video) — Turn product screenshots and recordings into a storyboard, timed shot list and MP4 locally with Python and FFmpeg. Version 1.0.1 disables new paid jobs and retains estimates and recovery for accepted tasks. — `★0` · `Python` · `MIT` · `2026-12-29` · `#video` `#ffmpeg` `#storyboard`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Coding, Architecture & Refactoring Skills (26)](#coding-architecture-refactoring-skills) · [Testing, Code Review & Security Audit Skills (29)](#testing-code-review-security-audit-skills) · [Frontend, UI/UX & Design System Skills (34)](#frontend-uiux-design-system-skills) · [DevOps, Cloud, Git & Database Skills (15)](#devops-cloud-git-database-skills) · [SEO, Growth, Writing & Social Skills (20)](#seo-growth-writing-social-skills) · [Browser Automation, Research & Ops Skills (14)](#browser-automation-research-ops-skills) · [Cursor Rules, Copilot Instructions & AGENTS.md (11)](#cursor-rules-copilot-instructions-agentsmd) · [Other AI Agent Skills (4)](#other-ai-agent-skills)
+[Coding, Architecture & Refactoring Skills (26)](#coding-architecture-refactoring-skills) · [Testing, Code Review & Security Audit Skills (30)](#testing-code-review-security-audit-skills) · [Frontend, UI/UX & Design System Skills (34)](#frontend-uiux-design-system-skills) · [DevOps, Cloud, Git & Database Skills (15)](#devops-cloud-git-database-skills) · [SEO, Growth, Writing & Social Skills (20)](#seo-growth-writing-social-skills) · [Browser Automation, Research & Ops Skills (14)](#browser-automation-research-ops-skills) · [Cursor Rules, Copilot Instructions & AGENTS.md (11)](#cursor-rules-copilot-instructions-agentsmd) · [Other AI Agent Skills (4)](#other-ai-agent-skills)
 
 ---
 
@@ -128,6 +128,7 @@
 - [Heizi Shuohua](https://github.com/buttercannfly/heizi-shuohua) — Anti-sycophancy AI roast skill for Claude Code, Cursor, Codex, and Antigravity with evidence-only audits and report cards. — `★6` · `TypeScript` · `MIT` · `#skill-md` `#review` `#audit`
 - [ward-audit](https://github.com/whereisdw/ward) — Cross-platform SKILL.md and read-only Rust CLI that audits local Claude Code and Codex session logs for secret file reads, leaked keys, destructive commands, and network hosts with zero telemetry. — `★2` · `Rust` · `MIT` · `#skill-md` `#security` `#audit`
 - [AxiVault Web3 &amp; MCP Security Skill](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) — Portable SKILL.md and zero-dependency Python security toolkit for Claude Code, Codex, Cursor, Gemini CLI, and Antigravity covering EVM/EIP-7702 disassembly, MCP tool-poisoning detection, OSV+EPSS package audits, and ERC-7802/MetaMorpho checks. — `★0` · `Python` · `MIT` · `#skill-md` `#security` `#evm`
+- [Measure an AI execution](https://github.com/neomundi-io/neomundi-measurement-mcp/tree/main/skills/measure-execution) — Helps an agent request a behavioral measurement and distinguish an unavailable signal from a measured value. — `★0` · `JavaScript` · `MIT` · [GitHub](https://github.com/neomundi-io/neomundi-measurement-mcp) · `#agent-skills` `#evaluation`
 
 ### Frontend, UI/UX & Design System Skills
 
@@ -315,4 +316,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **153** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **154** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-31_
